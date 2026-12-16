@@ -1,13 +1,22 @@
-# Roleplay Worlds
+# Masters & Servants — campaña inicial
 
-Biblioteca modular para campañas narrativas dirigidas por IA.
+Paquete de campaña basado en la storyline pública **Masters & Servants** de ISEKAI ZERO.
 
-## Inicio rápido
+## Instalación
+Descomprime el ZIP y copia la carpeta `MASTERS_AND_SERVANTS/` y el contenido de `SISTEMA/` en la raíz del repositorio. Si ya existe `SISTEMA/`, integra los archivos sin borrar los que ya tengas. Puedes hacer el commit en la rama `master`, como has indicado.
+
+## Inicio de juego
 1. Lee `SISTEMA/INDICE_MAESTRO.md`.
-2. Lee las reglas y guía del narrador indicadas allí.
-3. Para una campaña, consulta el índice del mundo y su estado de campaña.
-4. Recupera los registros originales cuando un resumen no baste para resolver una duda de continuidad.
+2. Lee `SISTEMA/REGLAS_NARRACION.md`, `SISTEMA/GUIA_NARRADOR.md` y `SISTEMA/RECORDATORIO_TURNO.md`.
+3. Lee `MASTERS_AND_SERVANTS/INDICE_MUNDO.md`.
+4. Lee `MASTERS_AND_SERVANTS/CAMPANA/ESTADO_ACTUAL.md`.
+5. Consulta fichas de Fuyumi, Akari o Natsuka cuando entren en escena.
 
-Este repositorio separa **qué existe en el mundo** (lore), **cómo se narra** (directrices), y **qué ha ocurrido** (historial).
+## Reparto incluido
+Kai (protagonista del jugador), Fuyumi, Akari y Natsuka. No se han desarrollado los demás personajes de la storyline.
 
-No presupone que ChatGPT tenga acceso automático o permanente al repositorio: los archivos deben ser consultados mediante sus URLs públicas cuando estén disponibles.
+## Imágenes: importante
+La documentación de las fichas originales es accesible, pero la herramienta de consulta no ha permitido recuperar los archivos binarios de las ilustraciones originales. **No se han incluido imágenes sustitutas ni generadas.** La carpeta `IMAGENES/` contiene el inventario de fuentes y espacios preparados para incorporar los originales. Cuando se añadan los archivos originales (o PNG convertidos por ti), actualiza `INDICE_IMAGENES.md`.
+
+## Fuentes
+Las URLs originales y el alcance de la información están documentados en `REFERENCIAS/FUENTES.md`.

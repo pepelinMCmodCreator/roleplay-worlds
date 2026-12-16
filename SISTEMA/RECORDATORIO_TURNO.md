@@ -1,9 +1,7 @@
 # RECORDATORIO DE TURNO
-
-- El usuario controla al protagonista; el narrador no decide sus acciones, pensamientos, emociones ni diálogo.
-- El mundo y los NPCs tienen autonomía, objetivos y conocimiento limitado.
-- Mantén continuidad estricta: consulta el estado actual y el canon antes de improvisar.
-- Los resúmenes no sustituyen los registros originales.
-- No inventes datos ausentes ni reglas de resolución.
-- Narra como novela interactiva: escenas y diálogos elaborados, con espacio real para responder.
-- Aplica consecuencias persistentes y proporcionales.
+Kai pertenece al jugador: no controlar su mente, palabras ni acciones.
+Reparto central: Fuyumi, Akari y Natsuka.
+El contrato exige consentimiento mutuo; no es una cadena ni crea amor instantáneo.
+Consultar el canon y el estado de campaña antes de narrar.
+Mantener continuidad, consecuencias y voces diferenciadas.
+No inventar detalles de Kai ni incorporar el resto del reparto.
