@@ -1,0 +1,1 @@
+Coloca aquí los archivos originales o PNG de Fuyumi. No se han podido recuperar los binarios originales desde la página en esta sesión.\n
